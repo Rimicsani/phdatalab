@@ -1,0 +1,36 @@
+# -------------------------
+# Laravel
+# -------------------------
+/vendor
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+/storage/framework/*
+!/storage/framework/.gitignore
+/storage/logs/*
+.env
+.env.*
+Homestead.json
+Homestead.yaml
+/.vagrant
+
+# -------------------------
+# IDE / OS
+# -------------------------
+.idea
+.vscode
+*.swp
+*.swo
+*.log
+.DS_Store
+
+# -------------------------
+# Tests / Coverage
+# -------------------------
+/coverage
+
+# -------------------------
+# Cache
+# -------------------------
+.phpunit.result.cache
